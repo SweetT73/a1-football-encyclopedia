@@ -1,0 +1,257 @@
+{
+  "schemaVersion": 1,
+  "description": "Canonical A1 topic discovery index, shared by the website and future app. Links reference existing records, not duplicate biographies or film records. Paths are relative to repository root.",
+  "divisions": [
+    {
+      "id": "football",
+      "title": "Football History",
+      "path": "index.html#football-history"
+    },
+    {
+      "id": "film",
+      "title": "Film Database & Streaming Guide",
+      "path": "a1-divisions.html#streaming"
+    },
+    {
+      "id": "filmmaking",
+      "title": "Original AI Filmmaking",
+      "path": "a1-divisions.html#filmmaking"
+    },
+    {
+      "id": "sports",
+      "title": "Sports Archive",
+      "path": "a1-divisions.html#sports"
+    },
+    {
+      "id": "novellas",
+      "title": "Graphic Novellas",
+      "path": "a1-divisions.html#novellas"
+    },
+    {
+      "id": "broadcast",
+      "title": "Podcast & Radio",
+      "path": "a1-divisions.html#broadcast"
+    },
+    {
+      "id": "cookbook",
+      "title": "Cookbook",
+      "path": "a1-divisions.html#cookbook"
+    },
+    {
+      "id": "research",
+      "title": "Persistent Research",
+      "path": "a1-divisions.html#research"
+    },
+    {
+      "id": "music",
+      "title": "Music",
+      "path": "a1-divisions.html#music"
+    },
+    {
+      "id": "bible",
+      "title": "Bible Study & Devotions",
+      "path": "a1-divisions.html#bible"
+    }
+  ],
+  "topics": [
+    {
+      "id": "rushing",
+      "title": "NFL Career Rushing Leaders — Top 100",
+      "divisions": [
+        "football"
+      ],
+      "description": "Historical career rushing leaderboard; current-season totals require updating.",
+      "path": "Leagues/NFL/rushing-top-100/index.html",
+      "tags": [
+        "NFL",
+        "rushing",
+        "statistics"
+      ],
+      "related": []
+    },
+    {
+      "id": "bears",
+      "title": "Chicago Bears",
+      "divisions": [
+        "football"
+      ],
+      "description": "Explore the franchise's historical archive and player records.",
+      "path": "Leagues/NFL/Chicago-Bears/index.html",
+      "tags": [
+        "NFL",
+        "Chicago",
+        "team"
+      ],
+      "related": [
+        "brians-song",
+        "gale"
+      ]
+    },
+    {
+      "id": "honor-bearers",
+      "title": "The Honor Bearers — 1987",
+      "divisions": [
+        "football",
+        "research"
+      ],
+      "description": "Explore the 1987 football history project and team records.",
+      "path": "Leagues/NFL/1987-Honorable-Draft-Class/index.html",
+      "tags": [
+        "1987",
+        "NFL",
+        "history"
+      ],
+      "related": []
+    },
+    {
+      "id": "brians-song",
+      "title": "Brian's Song",
+      "divisions": [
+        "football",
+        "film"
+      ],
+      "description": "Explore the 1971 and 2001 films and their connections with Chicago Bears history.",
+      "path": "Football-Films/index.html",
+      "tags": [
+        "movies",
+        "1971",
+        "2001",
+        "Chicago",
+        "friendship"
+      ],
+      "related": [
+        "bears",
+        "gale",
+        "brians-1971",
+        "brians-2001"
+      ]
+    },
+    {
+      "id": "brians-1971",
+      "title": "Brian's Song (1971)",
+      "divisions": [
+        "film",
+        "football"
+      ],
+      "description": "Explore the 1971 film record.",
+      "path": "Football-Films/Brians-Song-1971/index.html",
+      "tags": [
+        "1971",
+        "film",
+        "Chicago"
+      ],
+      "related": [
+        "brians-song",
+        "brians-2001"
+      ]
+    },
+    {
+      "id": "brians-2001",
+      "title": "Brian's Song (2001)",
+      "divisions": [
+        "film",
+        "football"
+      ],
+      "description": "Explore the 2001 film record.",
+      "path": "Football-Films/Brians-Song-2001/index.html",
+      "tags": [
+        "2001",
+        "film",
+        "Chicago"
+      ],
+      "related": [
+        "brians-song",
+        "brians-1971"
+      ]
+    },
+    {
+      "id": "gale",
+      "title": "Gale Sayers",
+      "divisions": [
+        "football"
+      ],
+      "description": "Explore his football history and related historical videos.",
+      "path": "players/gale-sayers/index.html",
+      "tags": [
+        "athlete",
+        "Chicago",
+        "NFL"
+      ],
+      "related": [
+        "bears",
+        "brians-song"
+      ]
+    },
+    {
+      "id": "toya",
+      "title": "Toya Cardin Jones",
+      "divisions": [
+        "football",
+        "sports"
+      ],
+      "description": "Explore the existing biography and athletic record.",
+      "path": "athletes/toya-cardin-jones/index.html",
+      "tags": [
+        "athlete",
+        "Texas"
+      ],
+      "related": [
+        "refugio"
+      ]
+    },
+    {
+      "id": "refugio",
+      "title": "Refugio Bobcats",
+      "divisions": [
+        "football",
+        "sports"
+      ],
+      "description": "Explore Texas high school football history and athletes.",
+      "path": "teams/high-school/refugio/index.html",
+      "tags": [
+        "Texas",
+        "high school"
+      ],
+      "related": [
+        "toya"
+      ]
+    },
+    {
+      "id": "tamu",
+      "title": "Texas A&M Aggies",
+      "divisions": [
+        "football",
+        "sports"
+      ],
+      "description": "Explore college football history and the 1998 Big 12 championship.",
+      "path": "teams/college/texas-am/index.html",
+      "tags": [
+        "college",
+        "Texas",
+        "1998"
+      ],
+      "related": []
+    },
+    {
+      "id": "nt-church",
+      "title": "The Church in the New Testament",
+      "divisions": [
+        "bible"
+      ],
+      "description": "Read the existing week-long Bible study and related passages.",
+      "path": "a1-divisions.html#bible",
+      "tags": [
+        "Scripture",
+        "Acts",
+        "church"
+      ],
+      "related": []
+    }
+  ],
+  "editorialSelections": [
+    "brians-song",
+    "honor-bearers",
+    "nt-church",
+    "rushing"
+  ]
+}
