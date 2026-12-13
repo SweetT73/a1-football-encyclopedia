@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "description": "Verified dated A1 publication updates. These are repository changes, not claims about public deployment, audience popularity, or external news.",
+  "items": [
+    {
+      "id": "catalog-expansion-1",
+      "kind": "a1-update",
+      "title": "Nine more records connected in A1 Topics",
+      "summary": "The discovery catalog expanded from 11 to 20 topics, adding NFL and college football directories, teams and player records.",
+      "publishedAt": "2026-12-13T05:14:31Z",
+      "source": {
+        "name": "A1 permanent repository",
+        "url": "https://github.com/SweetT73/a1-football-encyclopedia/commit/7eb14307832a30bd936c86a3813eba7384711aa0"
+      },
+      "topicIds": [
+        "nfl",
+        "college-football",
+        "brown",
+        "penn",
+        "penn-state",
+        "heisman",
+        "paterno",
+        "piccolo",
+        "payton"
+      ]
+    },
+    {
+      "id": "catalog-opening",
+      "kind": "a1-update",
+      "title": "A1 Topics discovery catalog established",
+      "summary": "The initial shared catalog connects 11 records across the A1 website's ten-division directory.",
+      "publishedAt": "2026-12-13T04:45:12Z",
+      "source": {
+        "name": "A1 permanent repository",
+        "url": "https://github.com/SweetT73/a1-football-encyclopedia/commit/d67f9383890b41d6896cc736be2fbb9af34c0e3e"
+      },
+      "topicIds": [
+        "brians-song",
+        "honor-bearers",
+        "nt-church",
+        "rushing"
+      ]
+    }
+  ]
+}
