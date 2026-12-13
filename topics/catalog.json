@@ -67,7 +67,10 @@
         "rushing",
         "statistics"
       ],
-      "related": []
+      "related": [
+        "nfl",
+        "payton"
+      ]
     },
     {
       "id": "bears",
@@ -84,7 +87,10 @@
       ],
       "related": [
         "brians-song",
-        "gale"
+        "gale",
+        "nfl",
+        "piccolo",
+        "payton"
       ]
     },
     {
@@ -101,7 +107,9 @@
         "NFL",
         "history"
       ],
-      "related": []
+      "related": [
+        "nfl"
+      ]
     },
     {
       "id": "brians-song",
@@ -123,7 +131,8 @@
         "bears",
         "gale",
         "brians-1971",
-        "brians-2001"
+        "brians-2001",
+        "piccolo"
       ]
     },
     {
@@ -179,7 +188,8 @@
       ],
       "related": [
         "bears",
-        "brians-song"
+        "brians-song",
+        "piccolo"
       ]
     },
     {
@@ -230,7 +240,9 @@
         "Texas",
         "1998"
       ],
-      "related": []
+      "related": [
+        "college-football"
+      ]
     },
     {
       "id": "nt-church",
@@ -246,6 +258,189 @@
         "church"
       ],
       "related": []
+    },
+    {
+      "id": "nfl",
+      "title": "National Football League",
+      "divisions": [
+        "football"
+      ],
+      "description": "Explore the existing NFL franchise and historical player directories.",
+      "path": "Leagues/NFL/index.html",
+      "tags": [
+        "NFL",
+        "teams",
+        "professional football"
+      ],
+      "related": [
+        "bears",
+        "rushing",
+        "honor-bearers"
+      ]
+    },
+    {
+      "id": "college-football",
+      "title": "College Football",
+      "divisions": [
+        "football",
+        "sports"
+      ],
+      "description": "Explore the existing college football schools, historical players, coaches and pioneers.",
+      "path": "Leagues/College-Football/index.html",
+      "tags": [
+        "college",
+        "NCAA",
+        "universities"
+      ],
+      "related": [
+        "brown",
+        "penn",
+        "penn-state",
+        "heisman",
+        "paterno",
+        "tamu"
+      ]
+    },
+    {
+      "id": "brown",
+      "title": "Brown Bears",
+      "divisions": [
+        "football",
+        "sports"
+      ],
+      "description": "Explore Brown University's football records and links to Joe Paterno and John Heisman.",
+      "path": "Leagues/College-Football/Ivy-League/Brown-Bears/index.html",
+      "tags": [
+        "Brown University",
+        "Ivy League",
+        "college"
+      ],
+      "related": [
+        "college-football",
+        "heisman",
+        "paterno"
+      ]
+    },
+    {
+      "id": "penn",
+      "title": "Penn Quakers",
+      "divisions": [
+        "football",
+        "sports"
+      ],
+      "description": "Explore the University of Pennsylvania football record, including John Heisman's playing history.",
+      "path": "Leagues/College-Football/Ivy-League/Penn-Quakers/index.html",
+      "tags": [
+        "Penn",
+        "University of Pennsylvania",
+        "Ivy League"
+      ],
+      "related": [
+        "college-football",
+        "heisman"
+      ]
+    },
+    {
+      "id": "penn-state",
+      "title": "Penn State Nittany Lions",
+      "divisions": [
+        "football",
+        "sports"
+      ],
+      "description": "Explore Penn State's football history and its connection to Joe Paterno.",
+      "path": "Leagues/College-Football/Big-Ten/Penn-State-Nittany-Lions/index.html",
+      "tags": [
+        "Penn State",
+        "Big Ten",
+        "college"
+      ],
+      "related": [
+        "college-football",
+        "paterno"
+      ]
+    },
+    {
+      "id": "heisman",
+      "title": "John William Heisman",
+      "divisions": [
+        "football",
+        "sports"
+      ],
+      "description": "Explore the historical player and coach's career and his connections with Brown and Penn.",
+      "path": "Leagues/College-Football/Historical-Coaches-and-Pioneers/John-Heisman/index.html",
+      "tags": [
+        "John Heisman",
+        "coach",
+        "pioneer",
+        "college"
+      ],
+      "related": [
+        "college-football",
+        "brown",
+        "penn"
+      ]
+    },
+    {
+      "id": "paterno",
+      "title": "Joe Paterno",
+      "divisions": [
+        "football",
+        "sports"
+      ],
+      "description": "Explore the existing biography covering Brown and Penn State football.",
+      "path": "Leagues/College-Football/Ivy-League/Brown-Bears/Quarterbacks/Joe-Paterno/index.html",
+      "tags": [
+        "coach",
+        "quarterback",
+        "college"
+      ],
+      "related": [
+        "college-football",
+        "brown",
+        "penn-state"
+      ]
+    },
+    {
+      "id": "piccolo",
+      "title": "Brian Piccolo",
+      "divisions": [
+        "football",
+        "film"
+      ],
+      "description": "Explore the existing Chicago Bears player record and its relationship to Brian's Song.",
+      "path": "Leagues/NFL/Chicago-Bears/Halfbacks/brian-piccolo/index.html",
+      "tags": [
+        "halfback",
+        "fullback",
+        "Chicago",
+        "NFL",
+        "Brian's Song"
+      ],
+      "related": [
+        "bears",
+        "gale",
+        "brians-song"
+      ]
+    },
+    {
+      "id": "payton",
+      "title": "Walter Payton",
+      "divisions": [
+        "football"
+      ],
+      "description": "Explore the existing Chicago Bears player record and related rushing history.",
+      "path": "Leagues/NFL/Chicago-Bears/Halfbacks/walter-payton/index.html",
+      "tags": [
+        "Chicago",
+        "NFL",
+        "rushing",
+        "running back",
+        "Sweetness"
+      ],
+      "related": [
+        "bears",
+        "rushing"
+      ]
     }
   ],
   "editorialSelections": [
